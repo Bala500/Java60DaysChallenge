@@ -129,20 +129,15 @@ class BankAccount
 		System.out.println("Bank Name is :"+Bn);
 		
 	}
-	double calculateInterest()
-		
+	double calculateInterest()	
 	{
-		
-		 return (Bal*Ir)/100;
-		 
-		 
+		 return (Bal*Ir)/100; 
 	}
 	
 	static void showTotalAccounts()
 	{
 		 System.out.println("Total Accounts in " + Bn + ": " + Ta);
 	}
-	
 	static void changeInterestRate(double newRate)
 	{
 		Ir = newRate;
